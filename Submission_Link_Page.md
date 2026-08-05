@@ -7,7 +7,7 @@
 ---
 
 ### 🔗 GitHub Repository Link
-**[https://github.com/shavedproduct/Ian-Osborn-ML-Course](https://github.com/shavedproduct/Ian-Osborn-ML-Course)**
+**[https://github.com/shavedproduct/Ian-Osborn-ML-Course-1](https://github.com/shavedproduct/Ian-Osborn-ML-Course-1)**
 
 ---
 
