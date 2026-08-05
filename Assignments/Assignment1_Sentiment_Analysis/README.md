@@ -1,4 +1,4 @@
-# 💬 Assignment 1: Sentiment Analysis of Customer Reviews
+# Assignment 1: Sentiment Analysis of Customer Reviews
 
 **Author:** Ian Osborn  
 **Course:** ITAI Machine Learning  
@@ -6,7 +6,7 @@
 
 ---
 
-## 📌 Problem Overview
+## Problem Overview
 
 In modern e-commerce and service industries, understanding customer sentiment at scale is vital for business success. Manually reviewing thousands of customer feedback submissions is inefficient and costly. 
 
@@ -14,7 +14,7 @@ This project builds an automated Natural Language Processing (NLP) sentiment cla
 
 ---
 
-## 📊 Dataset & Exploratory Data Analysis (EDA)
+## Dataset & Exploratory Data Analysis (EDA)
 
 * **Dataset Size:** 2,500 total reviews (Balanced: 1,250 Positive, 1,250 Negative).
 * **Text Length Analysis:**
@@ -23,7 +23,7 @@ This project builds an automated Natural Language Processing (NLP) sentiment cla
 
 ---
 
-## 🔬 Approach & Technical Workflow
+## Approach & Technical Workflow
 
 1. **Text Preprocessing & Cleaning:**
    * Lowercasing, removing punctuation, special characters, and HTML tags.
@@ -40,7 +40,7 @@ This project builds an automated Natural Language Processing (NLP) sentiment cla
 
 ---
 
-## 📈 Empirical Results & Performance
+## Empirical Results & Performance
 
 | Model | Train Accuracy | Test Accuracy | Precision | Recall | F1-Score |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -53,8 +53,7 @@ This project builds an automated Natural Language Processing (NLP) sentiment cla
 
 ---
 
-## 💡 Key Takeaways & Business Impact
+## Key Takeaways & Business Impact
 
 * **Perfect Separation:** The 39 key sentiment vocabulary terms (e.g., *awesome*, *horrible*, *boring*, *masterpiece*) provided distinct decision boundaries for both Logistic Regression and Naive Bayes models.
 * **Automated Triage:** Support teams can utilize this model to instantly flag negative customer sentiment and accelerate response times.
-
